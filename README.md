@@ -4,6 +4,10 @@
 
 <h1 align="center">BrowserBox by DOSAYGO</h1>
 
+BrowserBox is a remote browser isolation platform for security teams and organizations that need controlled web access. A 7-day evaluation costs $20 per seat with ID verification; validated organizations can apply for a free 14-day evaluation. [Choose an evaluation](https://browserbox.io/go/gh-bbx-snapshot-readme?to=evaluate).
+
+This repository is an August 2025 snapshot; current releases are maintained in BrowserBox/BrowserBox.
+
 <p align="center">
   <strong>Secure Your Digital World with Enterprise-Grade Remote Browser Isolation (RBI)</strong>
 </p>
