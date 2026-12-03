@@ -4,7 +4,7 @@
 
 <h1 align="center">BrowserBox by DOSAYGO</h1>
 
-BrowserBox is a remote browser isolation platform for security teams and organizations that need controlled web access. A 7-day evaluation costs $20 per seat with ID verification; validated organizations can apply for a free 14-day evaluation. [Choose an evaluation](https://browserbox.io/go/gh-bbx-snapshot-readme?to=evaluate).
+BrowserBox is a remote browser isolation platform for security teams and organizations that need controlled web access. A 7-day evaluation costs $20 per seat with ID verification; validated organizations can apply for a free 14-day evaluation. [Choose an evaluation](https://browserbox.io/go/gh-browserbox-aug-2025-snapshot-readme?to=evaluate).
 
 This repository is an August 2025 snapshot; current releases are maintained in BrowserBox/BrowserBox.
 
@@ -79,8 +79,8 @@ In today's threat landscape, standard browsing is a significant risk. BrowserBox
 
 BrowserBox requires a license for all use. Choose the option that's right for you:
 
-*   🚀 **[Get a Commercial License](https://dosaygo.com/commerce)** - Starting at $99/user/year. Volume discounts available.
-*   🌍 **[Get a Non-Commercial License](https://dosaygo.com/noncommercial)** - $39/user/year for non-profits, and government.
+*   **[Get a Commercial License](https://dosaygo.com/commerce)** - $119/seat/year. Volume discounts available.
+*   **[Get a Non-Commercial License](https://dosaygo.com/noncommercial)** - $49/seat/year for eligible non-profits, NGOs and government, with a 25-seat minimum ($1,225/year).
 *   🧪 **[Request a Demo](mailto:sales@dosaygo.com?subject=Demo)** - Experience the full power of BrowserBox.
 *   🛡️ **[Explore Solutions for Regulated Industries](https://dosaygo.com/regulated-enterprise.html)** - HIPAA, NIST 800-53, DLP, and more.
 
@@ -177,8 +177,8 @@ The `bbx` command-line interface is your primary tool for managing BrowserBox.
 ### 2. Purchase & Obtain Your Product Key
 
 A product key is required.
-*   **Commercial Use:** Starts at $99/user/year. [Purchase Commercial License](https://dosaygo.com/commerce).
-*   **Non-Commercial Use:** $39/user/year (for non-profits, government). [Purchase Non-Commercial License](https://dosaygo.com/noncommercial).
+*   **Commercial Use:** Costs $119/seat/year. [Purchase Commercial License](https://dosaygo.com/commerce).
+*   **Non-Commercial Use:** $49/seat/year for eligible non-profits, NGOs and government, with a 25-seat minimum ($1,225/year). [Purchase Non-Commercial License](https://dosaygo.com/noncommercial).
 *   **Evaluation:** [Request a Demo](mailto:sales@dosaygo.com?subject=Demo).
 
 You can also purchase directly via the `bbx` CLI on Linux/macOS:
